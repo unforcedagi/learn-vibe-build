@@ -275,7 +275,8 @@ function bindWall() {
 
 function render() {
   const r = parseHash();
-  const view = r.view === "submit" ? "submit" : r.view === "people" || r.view === "person" ? "people" : "wall";
+  const view =
+    r.view === "submit" ? "submit" : r.view === "people" || r.view === "person" ? "people" : r.view === "work" ? "" : "wall";
   setNav(view);
   if (r.view === "people") $app.innerHTML = people();
   else if (r.view === "person") $app.innerHTML = personView(r.slug);

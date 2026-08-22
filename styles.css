@@ -78,7 +78,7 @@ button, input, textarea, select { font-family: inherit; }
   font-size: 0.85rem;
   cursor: pointer;
 }
-.nav a.is-on, .nav a:hover, .pin-cta {
+.nav a.is-on, .nav a:hover {
   background: var(--paper);
   color: var(--ink);
   border-color: var(--paper);
